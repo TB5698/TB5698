@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Tanner 👋
 
-<!--
-**TB5698/TB5698** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm getting started in machine learning. I recently finished TripleTen's AI and Machine Learning program, and I have a FANUC HandlingTool certification. I come from hands-on work, and I'd like to apply machine learning to real automation equipment.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Employee Attrition MLOps Pipeline](https://github.com/TB5698/mlops-employee-attrition): experiment tracking, tests, CI/CD and drift monitoring
+- [Titanic Survival API](https://hub.docker.com/r/tb5698/titanic-survival-api): a Random Forest model served from a Docker container
+
+## Tools I've used
+
+Python, SQL, pandas, scikit-learn, TensorFlow/Keras, Docker, FastAPI, Git, MLflow
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/tanner-j-burke)

@@ -2,6 +2,8 @@
 
 I'm getting started in machine learning. I recently finished TripleTen's AI and Machine Learning program, and I have a FANUC HandlingTool certification. I come from hands-on work, and I'd like to apply machine learning to real automation equipment.
 
+**Portfolio:** [tb5698.github.io/My-portfolio](https://tb5698.github.io/My-portfolio/)
+
 ## Projects
 
 - [Employee Attrition MLOps Pipeline](https://github.com/TB5698/mlops-employee-attrition): experiment tracking, tests, CI/CD and drift monitoring

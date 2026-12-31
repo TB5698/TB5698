@@ -6,6 +6,7 @@ I'm getting started in machine learning. I recently finished TripleTen's AI and 
 
 ## Projects
 
+- [Used Car Price Estimator](https://github.com/TB5698/used-car-price-estimator): describe a car in plain English and get a price estimate, with a LightGBM model, an LLM chat, tests and Docker
 - [Employee Attrition MLOps Pipeline](https://github.com/TB5698/mlops-employee-attrition): experiment tracking, tests, CI/CD and drift monitoring
 - [Titanic Survival API](https://hub.docker.com/r/tb5698/titanic-survival-api): a Random Forest model served from a Docker container
 
